@@ -66,7 +66,7 @@ My development environments and code editors.
 <div align="left">
 
 <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
-<img src="https://img.shields.io/badge/Code::Blocks-000000?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Code::Blocks" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Codeblocks_Logo.svg" width="48" height="48" alt="Code::Blocks" />
 
 </div>
 
@@ -193,7 +193,7 @@ Mes éditeurs de code et environnements de développement.
 <div align="left">
 
 <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
-<img src="https://img.shields.io/badge/Code::Blocks-000000?style=for-the-badge&logo=codeblocks&logoColor=white" alt="Code::Blocks" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Codeblocks_Logo.svg" width="48" height="48" alt="Code::Blocks" />
 
 </div>
 
