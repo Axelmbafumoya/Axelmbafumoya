@@ -8,12 +8,14 @@
 
 <br>
 
-<a href="#english">🇬🇧 English</a> &nbsp; | &nbsp; <a href="#français">🇫🇷 Français</a>
+<a href="#english">🇬🇧 English</a> &nbsp; • &nbsp; <a href="#français">🇫🇷 Français</a>
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Full--Stack-Developer-0e75b6?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Always-Learning-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FULL--STACK-DEVELOPER-0e75b6?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-success?style=for-the-badge" />
+
+<br><br>
 
 </div>
 
@@ -21,7 +23,7 @@
 
 <a name="english"></a>
 
-# 🇬🇧 English
+# 🇬🇧 ENGLISH
 
 ## 👨‍💻 01 — About Me
 
@@ -39,23 +41,23 @@ I'm also interested in exploring **software security** and expanding my knowledg
 
 Technologies and tools I use and explore.
 
-### Languages
+### Programming Languages
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,c" />
-</div>
+</p>
 
 ### Frameworks & Libraries
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=adonis,tailwind" />
-</div>
+</p>
 
-### Tools & Platforms
+### Tools & Databases
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,figma,postgres" />
-</div>
+</p>
 
 ---
 
@@ -66,12 +68,7 @@ My development environments and code editors.
 <div align="left">
 
 <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
-<img
-  src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Codeblocks_logo.png"
-  width="48"
-  height="48"
-  alt="Code::Blocks"
-/>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Codeblocks%20Logo.svg" width="48" height="48" alt="Code::Blocks" />
 
 </div>
 
@@ -151,9 +148,31 @@ My development environments and code editors.
 
 ---
 
+## 🤝 06 — Let's Connect
+
+I'm always open to connecting with developers and exploring new opportunities.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/axel-mbafumoya-76a1b83b4/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:axelmbafu@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br><br>
+
+📧 **axelmbafu@gmail.com**
+
+</div>
+
+---
+
 <a name="français"></a>
 
-# 🇫🇷 Français
+# 🇫🇷 FRANÇAIS
 
 ## 👨‍💻 01 — À propos de moi
 
@@ -171,23 +190,23 @@ Je souhaite également approfondir mes connaissances en **sécurité logicielle*
 
 Les technologies et outils que j'utilise et que j'explore.
 
-### Langages
+### Langages de programmation
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,c" />
-</div>
+</p>
 
 ### Frameworks et bibliothèques
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=adonis,tailwind" />
-</div>
+</p>
 
-### Outils et plateformes
+### Outils et bases de données
 
-<div align="left">
+<p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,figma,postgres" />
-</div>
+</p>
 
 ---
 
@@ -198,12 +217,7 @@ Mes éditeurs de code et environnements de développement.
 <div align="left">
 
 <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
-<img
-  src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Codeblocks_logo.png"
-  width="48"
-  height="48"
-  alt="Code::Blocks"
-/>
+<img src="https://commons.wikimedia.org/wiki/Special:FilePath/Codeblocks%20Logo.svg" width="48" height="48" alt="Code::Blocks" />
 
 </div>
 
@@ -278,6 +292,28 @@ Mes éditeurs de code et environnements de développement.
 <br><br>
 
 <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Axelmbafumoya&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 06 — Me contacter
+
+Je suis toujours ouvert aux échanges avec d'autres développeurs et à la découverte de nouvelles opportunités.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/axel-mbafumoya-76a1b83b4/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+
+<a href="mailto:axelmbafu@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<br><br>
+
+📧 **axelmbafu@gmail.com**
 
 </div>
 
