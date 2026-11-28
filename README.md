@@ -66,7 +66,12 @@ My development environments and code editors.
 <div align="left">
 
 <img src="https://skillicons.dev/icons?i=vscode,pycharm" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Codeblocks_Logo.svg" width="48" height="48" alt="Code::Blocks" />
+<img
+  src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Codeblocks_logo.png"
+  width="48"
+  height="48"
+  alt="Code::Blocks"
+/>
 
 </div>
 
